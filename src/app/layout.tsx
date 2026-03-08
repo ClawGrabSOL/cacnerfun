@@ -10,10 +10,11 @@ export const metadata: Metadata = {
     "The first meme coin launchpad where every launch fights breast cancer. 0.02 SOL of every token launch is donated to breast cancer research.",
   icons: {
     icon: [
-      { url: "/logo.png", type: "image/png" },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/logo.png", type: "image/png", sizes: "64x64" },
     ],
-    apple: "/logo.png",
-    shortcut: "/logo.png",
+    apple: { url: "/logo.png", sizes: "180x180" },
+    shortcut: "/favicon.ico",
   },
   openGraph: {
     title: "cancerfun 🎀",
